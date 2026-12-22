@@ -9,6 +9,9 @@ public class PlayerMovement : MonoBehaviour
     Animator anim;
     Vector2 input;
     Vector2 facing = Vector2.down;   // start facing the camera
+    bool frozen;                     // true while fishing, in menus, cutscenes, etc.
+
+    public Vector2 Facing => facing;
 
     static readonly int MoveX = Animator.StringToHash("MoveX");
     static readonly int MoveY = Animator.StringToHash("MoveY");
@@ -20,8 +23,26 @@ public class PlayerMovement : MonoBehaviour
         anim = GetComponent<Animator>();
     }
 
+    // Stop the player from moving (used by fishing). He keeps facing the same way.
+    public void SetFrozen(bool value)
+    {
+        frozen = value;
+        if (frozen)
+        {
+            input = Vector2.zero;
+            rb.linearVelocity = Vector2.zero;
+        }
+    }
+
     void Update()
     {
+        if (frozen)
+        {
+            input = Vector2.zero;
+            anim.SetFloat(Speed, 0f);
+            return;
+        }
+
         var kb = Keyboard.current;
         if (kb == null) return;
 
