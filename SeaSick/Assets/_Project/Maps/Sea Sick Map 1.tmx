@@ -37,13 +37,13 @@
   </tile>
  </tileset>
  <tileset firstgid="99" name="Dirt Tiles" tilewidth="16" tileheight="16" tilecount="16" columns="4">
-  <image source="../../../../../../Users/ianki/OneDrive/Pictures/Sea Sick/Sprites/Dirt Tileset - Sea Sick.aseprite" width="64" height="64"/>
+  <image source="../Sprites/Dirt Tileset - Sea Sick.aseprite" width="64" height="64"/>
  </tileset>
  <tileset firstgid="115" name="Water" tilewidth="16" tileheight="16" tilecount="16" columns="4">
-  <image source="../../../../../../Users/ianki/OneDrive/Pictures/Sea Sick/Sprites/Water Tileset - Sea Sick.aseprite" width="64" height="64"/>
+  <image source="../Sprites/Water Tileset - Sea Sick.aseprite" width="64" height="64"/>
  </tileset>
  <tileset firstgid="131" name="Cliff" tilewidth="16" tileheight="16" tilecount="30" columns="6">
-  <image source="../../../../../../Users/ianki/OneDrive/Pictures/Sea Sick/Sprites/Cliff Tileset Tiled - Sea Sick.aseprite" width="96" height="80"/>
+  <image source="../Sprites/Cliff Tileset Tiled - Sea Sick.aseprite" width="96" height="80"/>
  </tileset>
  <layer id="1" name="Tile Layer 1" width="100" height="100">
   <data encoding="csv">
