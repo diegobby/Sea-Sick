@@ -1,39 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="100" height="100" tilewidth="16" tileheight="16" infinite="1" nextlayerid="5" nextobjectid="76">
  <tileset firstgid="1" name="Dirt Tiles" tilewidth="16" tileheight="16" tilecount="16" columns="4">
-  <image source="../../../../../../../../Users/ianki/OneDrive/Pictures/Sea Sick/Sprites/Dirt Tileset - Sea Sick.aseprite" width="64" height="64"/>
+  <image source="../Sprites/Dirt Tileset - Sea Sick.aseprite" width="64" height="64"/>
  </tileset>
  <tileset firstgid="17" name="Cliff" tilewidth="16" tileheight="16" tilecount="30" columns="6">
-  <image source="../../../../../../../../Users/ianki/OneDrive/Pictures/Sea Sick/Sprites/Cliff Tileset Tiled - Sea Sick.aseprite" width="96" height="80"/>
+  <image source="../Sprites/Cliff Tileset Tiled - Sea Sick.aseprite" width="96" height="80"/>
  </tileset>
  <tileset firstgid="47" name="Water" tilewidth="16" tileheight="16" tilecount="16" columns="4">
-  <image source="../../../../../../../../Users/ianki/OneDrive/Pictures/Sea Sick/Sprites/Water Tileset - Sea Sick.aseprite" width="64" height="64"/>
+  <image source="../Sprites/Water Tileset - Sea Sick.aseprite" width="64" height="64"/>
  </tileset>
  <tileset firstgid="63" name="Wood" tilewidth="16" tileheight="16" tilecount="32" columns="8">
-  <image source="../../../../../../../../Users/ianki/OneDrive/Pictures/Sea Sick/Sprites/Wood Tileset - Sea Sick.aseprite" width="128" height="64"/>
+  <image source="../Sprites/Wood Tileset - Sea Sick.aseprite" width="128" height="64"/>
  </tileset>
  <tileset firstgid="95" name="Tree 1 Solo - Sea Sick" tilewidth="48" tileheight="64" tilecount="1" columns="0">
   <grid orientation="orthogonal" width="1" height="1"/>
   <tile id="0">
-   <image source="../../../../../../../../Users/ianki/OneDrive/Pictures/Sea Sick/Sprites/Tree 1 Solo - Sea Sick.aseprite" width="48" height="64"/>
+   <image source="../Sprites/Tree 1 Solo - Sea Sick.aseprite" width="48" height="64"/>
   </tile>
  </tileset>
  <tileset firstgid="96" name="Tree 2 Solo - Sea Sick" tilewidth="48" tileheight="64" tilecount="1" columns="0">
   <grid orientation="orthogonal" width="1" height="1"/>
   <tile id="0">
-   <image source="../../../../../../../../Users/ianki/OneDrive/Pictures/Sea Sick/Sprites/Tree 2 Solo - Sea Sick.aseprite" width="48" height="64"/>
+   <image source="../Sprites/Tree 2 Solo - Sea Sick.aseprite" width="48" height="64"/>
   </tile>
  </tileset>
  <tileset firstgid="97" name="House tile - Sea Sick" tilewidth="112" tileheight="112" tilecount="1" columns="0">
   <grid orientation="orthogonal" width="1" height="1"/>
   <tile id="0">
-   <image source="../../../../../../../../Users/ianki/OneDrive/Pictures/Sea Sick/Sprites/House tile - Sea Sick.aseprite" width="112" height="112"/>
+   <image source="../Sprites/House tile - Sea Sick.aseprite" width="112" height="112"/>
   </tile>
  </tileset>
  <tileset firstgid="98" name="Character" tilewidth="32" tileheight="32" tilecount="1" columns="0">
   <grid orientation="orthogonal" width="1" height="1"/>
   <tile id="0">
-   <image source="../../../../../../../../Users/ianki/OneDrive/Pictures/Sea Sick/Sprites/South Character.png" width="32" height="32"/>
+   <image source="../Sprites/South Character.png" width="32" height="32"/>
   </tile>
  </tileset>
  <layer id="1" name="Tile Layer 1" width="100" height="100">
