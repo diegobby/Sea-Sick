@@ -9,9 +9,12 @@ public class PlayerMovement : MonoBehaviour
     Animator anim;
     Vector2 input;
     Vector2 facing = Vector2.down;   // start facing the camera
-    bool frozen;                     // true while fishing, in menus, cutscenes, etc.
+    bool frozen;                     // fishing, menus, cutscenes
+    bool attackLocked;               // mid-attack: can't walk, but can lunge
+    Vector2 lunge;
 
     public Vector2 Facing => facing;
+    public bool IsFrozen => frozen;
 
     static readonly int MoveX = Animator.StringToHash("MoveX");
     static readonly int MoveY = Animator.StringToHash("MoveY");
@@ -23,20 +26,31 @@ public class PlayerMovement : MonoBehaviour
         anim = GetComponent<Animator>();
     }
 
-    // Stop the player from moving (used by fishing). He keeps facing the same way.
+    // Stop the player completely (used by fishing). He keeps facing the same way.
     public void SetFrozen(bool value)
     {
         frozen = value;
-        if (frozen)
-        {
-            input = Vector2.zero;
-            rb.linearVelocity = Vector2.zero;
-        }
+        if (frozen) { input = Vector2.zero; rb.linearVelocity = Vector2.zero; }
+        else unfrozenAt = Time.time;
     }
+
+    // True for a moment after unfreezing, so the click that closed fishing/menus isn't read as an attack.
+    float unfrozenAt = -1f;
+    public bool JustUnfrozen => Time.time - unfrozenAt < 0.15f;
+
+    // Used by PlayerCombat: no walking while attacking, facing stays locked.
+    public void SetAttackLock(bool value)
+    {
+        attackLocked = value;
+        if (!value) lunge = Vector2.zero;
+    }
+
+    // Small forward step during an attack's active frames.
+    public void SetLunge(Vector2 velocity) => lunge = velocity;
 
     void Update()
     {
-        if (frozen)
+        if (frozen || attackLocked)
         {
             input = Vector2.zero;
             anim.SetFloat(Speed, 0f);
@@ -66,6 +80,7 @@ public class PlayerMovement : MonoBehaviour
 
     void FixedUpdate()
     {
-        rb.linearVelocity = input * moveSpeed;
+        if (frozen) { rb.linearVelocity = Vector2.zero; return; }
+        rb.linearVelocity = attackLocked ? lunge : input * moveSpeed;
     }
 }

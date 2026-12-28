@@ -16,19 +16,19 @@ MonoBehaviour:
   hookZone: 50
   greatPercent: 30
   biteDelay: {x: 1.2, y: 3.5}
-  fishSpeed: 110
-  erratic: 85.9
+  fishSpeed: 200
+  erratic: 100
   barSize: 50
   reelPower: 520
-  driftBack: 200
+  driftBack: 400
   damping: 2.2
   fillPerSec: 22
-  drainPerSec: 14
+  drainPerSec: 25
   startMeter: 25
   greatStartMeter: 45
-  plagueEnabled: 0
-  sickChance: 0.6
-  sickSpeedMultiplier: 1.25
+  plagueEnabled: 1
+  sickChance: 0.819
+  sickSpeedMultiplier: 0.5
   reversalsPerSec: 0.6
   fish:
   - name: Minnow
