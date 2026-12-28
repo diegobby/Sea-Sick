@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="100" height="100" tilewidth="16" tileheight="16" infinite="1" nextlayerid="5" nextobjectid="73">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="100" height="100" tilewidth="16" tileheight="16" infinite="1" nextlayerid="5" nextobjectid="75">
  <tileset firstgid="1" name="Dirt Tiles" tilewidth="16" tileheight="16" tilecount="16" columns="4">
   <image source="../Sprites/Dirt Tileset - Sea Sick.aseprite" width="64" height="64"/>
  </tileset>
@@ -344,5 +344,8 @@
  <objectgroup id="3" name="House" offsetx="1.25" offsety="8.25">
   <object id="53" gid="97" x="-50" y="154.667" width="112" height="112"/>
  </objectgroup>
- <objectgroup id="4" name="Character" offsetx="104.5" offsety="-9"/>
+ <objectgroup id="4" name="Character" offsetx="104.5" offsety="-9">
+  <object id="73" gid="98" x="-112.5" y="189" width="32" height="32"/>
+  <object id="74" gid="98" x="-112.5" y="189" width="32" height="32"/>
+ </objectgroup>
 </map>
