@@ -12,6 +12,8 @@ public class PlayerMovement : MonoBehaviour
     bool frozen;                     // fishing, menus, cutscenes
     bool attackLocked;               // mid-attack: can't walk, but can lunge
     Vector2 lunge;
+    Vector2 knockVelocity;           // getting hit pushes him back for a moment
+    float knockUntil;
 
     public Vector2 Facing => facing;
     public bool IsFrozen => frozen;
@@ -48,9 +50,17 @@ public class PlayerMovement : MonoBehaviour
     // Small forward step during an attack's active frames.
     public void SetLunge(Vector2 velocity) => lunge = velocity;
 
+    // Shoved by a hit (used by Health). He can't steer until it wears off.
+    public bool IsKnockedBack => Time.time < knockUntil;
+    public void Knockback(Vector2 velocity, float seconds)
+    {
+        knockVelocity = velocity;
+        knockUntil = Time.time + seconds;
+    }
+
     void Update()
     {
-        if (frozen || attackLocked)
+        if (frozen || attackLocked || IsKnockedBack)
         {
             input = Vector2.zero;
             anim.SetFloat(Speed, 0f);
@@ -81,6 +91,12 @@ public class PlayerMovement : MonoBehaviour
     void FixedUpdate()
     {
         if (frozen) { rb.linearVelocity = Vector2.zero; return; }
+        if (IsKnockedBack)
+        {
+            rb.linearVelocity = knockVelocity;
+            knockVelocity = Vector2.Lerp(knockVelocity, Vector2.zero, 12f * Time.fixedDeltaTime);
+            return;
+        }
         rb.linearVelocity = attackLocked ? lunge : input * moveSpeed;
     }
 }
