@@ -16,11 +16,8 @@ MonoBehaviour:
   - id: footstep_grass
     category: 0
     clips:
-    - {fileID: 8300000, guid: b963e52393a1ae748919eef7ce9f45da, type: 3}
     - {fileID: 8300000, guid: 95965d7086b7690429741de01775f5c1, type: 3}
     - {fileID: 8300000, guid: 714d11a68ee94a64fa40fc356fb8e11b, type: 3}
-    - {fileID: 8300000, guid: dbe00adc810bd2144a3bccb667b0fa79, type: 3}
-    - {fileID: 8300000, guid: 838020207c3f9eb4b9ce7a27b54f7f74, type: 3}
     volume: 1
     volumeVariance: 0.05
     pitch: 1

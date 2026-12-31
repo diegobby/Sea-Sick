@@ -56,7 +56,7 @@ MonoBehaviour:
   extendNeedsFinisherHit: 1
   extendWindow: 0.3
   loopDamageBonus: 0.25
-  maxLoops: 5
+  maxLoops: 3
   hitboxHeight: 0.6
   hitMask:
     serializedVersion: 2
