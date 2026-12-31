@@ -11,12 +11,15 @@ ScriptedImporter:
   importerVersion: 34
   pixelsPerUnit: 16
   edgesPerEllipse: 32
-  numberOfObjectsImported: 213
+  numberOfObjectsImported: 419
   tilesAsObjects: 0
   sortingMode: 0
   isIsometric: 0
   customImporterClassName: 
   internalTilesets:
+  - {instanceID: 0}
+  - {instanceID: 0}
+  - {instanceID: 0}
   - {instanceID: 0}
   - {instanceID: 0}
   - {instanceID: 0}
